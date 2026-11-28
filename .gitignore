@@ -1,0 +1,17 @@
+*.pyc
+__pycache__/
+*.sqlite3
+analytics.db
+.env
+.venv/
+.eggs/
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+.mypy_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+alembic/versions/
